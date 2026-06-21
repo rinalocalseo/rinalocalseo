@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Mst. Rina 👋
 
-<!--
-**rinalocalseo/rinalocalseo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Local SEO Expert
 
-Here are some ideas to get you started:
+Helping local businesses rank higher on Google Maps and generate more calls, leads, and customers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Services
+- Google Business Profile Optimization
+- Local SEO
+- Citation Building
+- NAP Consistency
+- Local Keyword Research
+- Reputation Management
+
+### Industries I Work With
+- Driving Schools
+- Dentists
+- Lawyers
+- Plumbers
+- Home Services
+
+### Connect With Me
+🔗https://www.linkedin.com/in/mstrina9401/
+
+🐦 X: https://x.com/rinakhatun9401
