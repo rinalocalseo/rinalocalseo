@@ -19,7 +19,10 @@ Helping local businesses rank higher on Google Maps and generate more calls, lea
 - Plumbers
 - Home Services
 
-### Connect With Me
+## 📍 Contact
+
 🔗https://www.linkedin.com/in/mstrina9401/
 
 🐦 X: https://x.com/rinakhatun9401
+
+📧 Available for Local SEO Projects & Google Business Profile Optimization and free audit.
