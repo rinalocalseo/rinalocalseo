@@ -2,7 +2,7 @@
 
 ## Local SEO Expert
 
-Helping local businesses rank higher on Google Maps and generate more calls, leads, and customers.
+🚀 I help Driving Schools generate more calls, leads, and enrollments through Local SEO, Google Business Profile Optimization, and AI-powered marketing strategies.
 
 ### Services
 - Google Business Profile Optimization
