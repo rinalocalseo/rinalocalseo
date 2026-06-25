@@ -13,11 +13,11 @@
 - Reputation Management
 
 ### Industries I Work With
+🎯 Specializing In:
 - Driving Schools
-- Dentists
-- Lawyers
-- Plumbers
-- Home Services
+- Multi-Location Driving Schools
+- New Driving Schools
+- Driving Schools Running Google Ads
 
 ## 📍 Contact
 
