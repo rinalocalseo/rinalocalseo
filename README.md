@@ -19,7 +19,7 @@
 - New Driving Schools
 - Driving Schools Running Google Ads
 
-## 📍 Contact
+📍 Let's Connect
 
 🔗https://www.linkedin.com/in/mstrina9401/
 
