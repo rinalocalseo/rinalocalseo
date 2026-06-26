@@ -129,6 +129,8 @@ My goal is to help local businesses:
 
 💰 Generate more leads and customers
 
+🔴 Free GBP Audit Template
+
 🌐 Connect With Me
 
 🔗https://www.linkedin.com/in/mstrina9401/
