@@ -1,140 +1,16 @@
-# Hi, I'm Mst. Rina 👋
+I'm **Mst Rina**, a Local SEO Expert and AI Growth Specialist based in Rajshahi, Bangladesh, helping small and local businesses dominate Google Search and Google Maps.
 
-## Driving School Local SEO Expert & AI Growth Specialist
+My core focus is helping **driving schools, dentists, law firms, and local service providers** turn Google visibility into real customers — more calls, more bookings, and more revenue.
 
-I help driving schools increase Google Maps visibility, generate more phone calls, improve local rankings, and attract more student enrollments through Local SEO, Google Business Profile Optimization, and AI-powered marketing strategies.
+I specialize in:
 
-## 🚀 What I Do
+- 📍 **Google Business Profile Optimization** — turning a basic listing into a lead-generating machine
+- 🔍 **Local SEO Strategy** — ranking businesses in the coveted Google Map Pack (Top 3)
+- ⚙️ **Technical SEO** — fixing what's silently holding a website back from ranking
+- 🤖 **AI Marketing Automation** — using AI tools to automate reviews, follow-ups, and content
 
-✔ Google Business Profile Optimization
+What sets my approach apart is a **data-driven, checklist-based process** — every audit, strategy, and optimization follows a proven system, not guesswork.
 
-✔ Local SEO Strategy
+I'm currently available for freelance and long-term local SEO projects. If your business isn't showing up when customers search for you nearby, let's fix that.
 
-✔ Driving School SEO
-
-✔ Citation Building & NAP Consistency
-
-✔ Local Keyword Research
-
-✔ Review Generation & Reputation Management
-
-✔ AI Marketing Automation
-
-✔ Local Content Marketing
-
-✔ Multi-Location SEO
-
-### Industries I Work With
-
-## 📈 How I Help Driving Schools Grow
-
-Driving schools often struggle with:
-
-❌ Low Google Maps visibility
-
-❌ Few reviews
-
-❌ Poor local rankings
-
-❌ Inconsistent business information
-
-❌ Low website traffic
-
-❌ Declining bookings
-
-I help solve these challenges through proven Local SEO and Google Business Profile strategies.
-
-## 🎯 Industries I Specialize In
-
-🚗 Driving Schools
-
-🦷 Dentists
-
-⚖️ Law Firms
-
-🏥 Healthcare Providers
-
-🏠 Home Service Businesses
-
-📍 Local Businesses
-
-## 🛠 Featured Resources
-
-📌 Local SEO Audit Checklist
-
-📌 Google Business Profile Optimization Guide
-
-📌 Driving School SEO Strategy
-
-📌 AI Marketing Prompts for Local Businesses
-
-📌 Local SEO Case Studies
-
-📊 Core SEO Expertise
-
-### Google Business Profile
-
-- GBP Optimization
-- Google Posts
-- Service Setup
-- Q&A Optimization
-- Review Strategy
-
-### Local SEO
-
-- Local Keyword Research
-- Local Landing Pages
-- Citation Building
-- NAP Consistency
-- Local Link Building
-
-### Technical SEO
-
-- Site Structure
-- Internal Linking
-- Schema Markup
-- Core Web Vitals
-- SEO Audits
-
-### AI Marketing
-
-- AI Content Creation
-- SEO Prompt Engineering
-- Marketing Automation
-- AI Workflow Development
-
-## 📚 Current Focus
-
-🔹 Driving School SEO
-
-🔹 Google Business Profile Optimization
-
-🔹 AI Marketing Systems
-
-🔹 Local Search Visibility
-
-🔹 Lead Generation for Local Businesses
-
-## 📈 Results-Oriented Approach
-
-My goal is to help local businesses:
-
-📍 Rank higher in Google Maps
-
-📞 Generate more phone calls
-
-⭐ Get more positive reviews
-
-🚀 Increase local visibility
-
-💰 Generate more leads and customers
-
-🔴 Free GBP Audit Template
-
-🌐 Connect With Me
-
-🔗https://www.linkedin.com/in/mstrina9401/
-
-🐦 X: https://x.com/rinakhatun9401
-
-📧 Available for Local SEO Projects & Google Business Profile Optimization and free audit.
+📩 **DM me to rank #1 on Google Maps.**
